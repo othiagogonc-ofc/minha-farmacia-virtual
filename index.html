@@ -14,6 +14,16 @@ body.easy-view .unit{font-size:12px;bottom:8px;right:8px}
 .viewtoggle{white-space:nowrap;min-height:43px}
 @media(max-width:580px){body.easy-view .products{grid-template-columns:1fr}body.easy-view .art{height:200px}body.easy-view .art svg,body.easy-view .art img{height:180px;width:180px}}
 @media(min-width:1000px){body.easy-view .products{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Fit each product image inside its card without cropping. */
+body .product .art > img,
+body .product .art > svg {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: calc(100% - 24px);
+  height: calc(100% - 24px);
+  object-fit: contain;
+}
 </style></head><body class="easy-view">
 <header class="top"><div class="brand"><span class="brandmark">✚</span><div><h1>Minha Farmácia</h1><p>Loja virtual • Aprendizagem funcional</p></div></div><div class="stamp">SIMULAÇÃO • SEM COMPRAS REAIS</div></header>
 <main class="wrap"><div class="hero"><div class="panel intro"><h2>Vamos fazer compras na farmácia?</h2><p>Encontre produtos de higiene, autocuidado e primeiros socorros. Leia a lista, reconheça os produtos, confira o orçamento e finalize a compra de treinamento.</p><div class="steps">1. Procurar → 2. Selecionar → 3. Conferir → 4. Pagar</div><p class="note" style="margin-top:12px">Os produtos e valores são ilustrativos. Não há venda de medicamentos nem orientação de uso ou dosagem.</p></div><div class="panel wallet"><small>💳 Saldo disponível para treinamento</small><div id="balance" class="money">R$ 150,00</div><div class="note">Dinheiro inteiramente fictício</div><div class="wallet-actions"><button class="smallbtn" id="receive">＋ Receber dinheiro</button><button class="smallbtn" id="setbalance">Alterar saldo</button><button class="smallbtn" id="reset">Recomeçar</button></div></div></div>
